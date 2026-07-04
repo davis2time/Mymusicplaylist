@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="31dp"
+    android:viewportHeight="71"
+    android:viewportWidth="71"
+    android:width="31dp">
+      <group android:name ="animatedIcon">
+          <path android:fillColor="#3B88C3"
+            android:pathData="M36,32a4,4 0,0 1,-4 4H4a4,4 0,0 1,-4 -4V4a4,4 0,0 1,4 -4h28a4,4 0,0 1,4 4v28z"/>
+
+          <path android:fillColor="#FFF" android:pathData="M8,7l22,11L8,29z"/>
+      </group>
+
+</vector>
