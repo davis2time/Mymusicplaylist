@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyMusicplaylist" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name ="Theme.startScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/animated_icon_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyMusicplaylist</item>
+    </style>
+</resources>
